@@ -1,0 +1,16 @@
+{
+  "current": {
+    "sections": {
+      "cart-drawer": {
+        "type": "cart-drawer",
+        "settings": {
+          "products": [
+            "tech-organizer",
+            "utility-pouch"
+          ]
+        }
+      }
+    }
+  },
+  "presets": {}
+}

@@ -1,0 +1,14 @@
+<dialog id="CartDrawer" class="cart-drawer" aria-labelledby="CartDrawerTitle"><div class="drawer-header"><h2 id="CartDrawerTitle">Your bag</h2><button type="button" data-close-dialog aria-label="Close shopping bag">Close</button></div><div data-cart-fragment="cart-drawer" data-section-id="{{ section.id }}">{% render 'cart-content', cart: cart, routes: routes, cart_form_id: 'DrawerCartForm', recommendations: section.settings.products %}</div><p class="form-error" role="alert" data-cart-error></p><a href="{{ routes.cart_url }}" class="text-link">View full bag</a></dialog>
+{% schema %}
+{
+  "name": "Bag drawer",
+  "settings": [
+    {
+      "type": "product_list",
+      "id": "products",
+      "label": "Accessory recommendations",
+      "limit": 2
+    }
+  ]
+}
+{% endschema %}

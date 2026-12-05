@@ -1,0 +1,18 @@
+{
+  "our-story": {
+    "title": "Our story",
+    "content": "<p>FIELDWORK is an independent Shopify portfolio project by Ilya Gulevskiy. The brand and products are fictional.</p><h2>A smaller collection, explained properly.</h2><p>The collection starts with what you carry: a laptop, a bottle, a charger, or clothes for a couple of nights. Each model has a clear purpose, with dimensions and packing examples to help you compare.</p><p>This working demonstration includes product variants, editable specifications, optional initials and a Shopify cart. Product imagery is generated; materials and measurements are sample specifications.</p><p>No goods are offered for sale. No real orders or payments are accepted.</p>"
+  },
+  "shipping-returns": {
+    "title": "Shipping & returns",
+    "content": "<p><strong>Portfolio demonstration only. These are sample policies, not an offer by a real seller.</strong></p><h2>No real orders</h2><p>FIELDWORK is a fictional store. Products are not shipped, payments are not collected and there is no commercial returns service.</p><h2>Illustrative delivery</h2><p>A production store could offer tracked standard delivery in 3–5 business days after dispatch. Delivery regions, rates and exclusions would be configured by its owner in Shopify.</p><h2>Illustrative returns</h2><p>A production policy could allow returns within 30 days of delivery for unused items. Return costs, exclusions and personalised items would need a clear policy approved by the real seller.</p><p>Do not place an order expecting goods or delivery. No real consumer purchase is available on this demonstration.</p>"
+  },
+  "care": {
+    "title": "Care",
+    "content": "<h2>Keep it simple.</h2><p>Empty the bag and brush away loose dirt. Spot clean with a soft cloth, lukewarm water and a small amount of mild soap. Wipe away residue, then air dry with pockets open.</p><p>Do not machine wash, tumble dry, bleach or iron. Keep zippers clear of grit. Store dry, away from direct sunlight.</p><p>These are illustrative care instructions for fictional products. No physical products have been manufactured or tested.</p>"
+  },
+  "contact": {
+    "title": "Contact",
+    "content": "<p>FIELDWORK is a fictional brand and a working Shopify theme portfolio project. There is no customer service desk or physical shop.</p><h2>Talk about a project</h2><p>For theme development, product page improvements or mobile fixes, visit <a href=\"https://gulevskii.dev\">Ilya Gulevskiy’s portfolio</a>.</p><p>Please do not submit payment information or attempt to place a real order.</p>"
+  }
+}

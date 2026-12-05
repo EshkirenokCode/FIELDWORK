@@ -1,0 +1,21 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "settings": {}
+    },
+    "recommendations": {
+      "type": "recommendations",
+      "settings": {
+        "products": [
+          "tech-organizer",
+          "utility-pouch"
+        ]
+      }
+    }
+  },
+  "order": [
+    "main",
+    "recommendations"
+  ]
+}

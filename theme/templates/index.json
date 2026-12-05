@@ -1,0 +1,64 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "product": "transit-pack"
+      }
+    },
+    "edit": {
+      "type": "collection-edit",
+      "settings": {
+        "products": [
+          "daypack",
+          "crossbody",
+          "weekender",
+          "laptop-sleeve"
+        ],
+        "heading": "Start with what you carry."
+      }
+    },
+    "compare": {
+      "type": "compare",
+      "settings": {},
+      "blocks": {
+        "transit": {
+          "type": "model",
+          "settings": {
+            "product": "transit-pack",
+            "title": "Transit Pack",
+            "use": "For work, with room to stay overnight.",
+            "capacity": "22 L",
+            "laptop": "16″ · 36 × 25 × 2 cm",
+            "best": "Laptop + a change of clothes"
+          }
+        },
+        "day": {
+          "type": "model",
+          "settings": {
+            "product": "daypack",
+            "title": "Daypack",
+            "use": "For a lighter day in the city.",
+            "capacity": "16 L",
+            "laptop": "14″ · 32 × 23 × 2 cm",
+            "best": "Daily essentials + a light layer"
+          }
+        }
+      },
+      "block_order": [
+        "transit",
+        "day"
+      ]
+    },
+    "story": {
+      "type": "details-story",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "edit",
+    "compare",
+    "story"
+  ]
+}

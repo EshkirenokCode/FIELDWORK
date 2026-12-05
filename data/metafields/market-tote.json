@@ -1,0 +1,24 @@
+{
+  "short_description": "For the commute, the market and the way home.",
+  "dimensions": "38 × 34 × 14 cm · 18 L",
+  "materials": "420D nylon ripstop shell, polyester lining, matte coil zippers. Padding where needed. Sample specification.",
+  "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+  "fit_items": [
+    {
+      "item": "Laptop",
+      "dimensions": "32 × 23 × 2 cm",
+      "note": "Maximum device dimensions, including its case."
+    },
+    {
+      "item": "Water bottle",
+      "dimensions": "Ø 7 × 25 cm · 750 ml",
+      "note": "Upright in the side pocket."
+    },
+    {
+      "item": "Light layers",
+      "dimensions": "Folded bundle: 28 × 20 × 8 cm",
+      "note": "A T-shirt and light overshirt."
+    }
+  ],
+  "personalization_enabled": false
+}

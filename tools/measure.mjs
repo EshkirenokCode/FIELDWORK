@@ -1,0 +1,7 @@
+import fs from 'node:fs/promises';import zlib from 'node:zlib';
+const luminance=hex=>{const rgb=hex.replace('#','').match(/../g).map(h=>parseInt(h,16)/255).map(c=>c<=.04045?c/12.92:((c+.055)/1.055)**2.4);return .2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2];};
+const contrast=(a,b)=>{const [x,y]=[luminance(a),luminance(b)].sort((a,b)=>b-a);return Number(((x+.05)/(y+.05)).toFixed(2));};
+const files=['fieldwork.css','fieldwork.js',...(await fs.readdir('theme/assets')).filter(f=>f.endsWith('.jpg'))];const resources=[];
+for(const f of files){const data=await fs.readFile('theme/assets/'+f);resources.push({file:f,bytes:data.length,gzipBytes:f.endsWith('.css')||f.endsWith('.js')?zlib.gzipSync(data).length:null});}
+const report={date:new Date().toISOString(),environment:'macOS arm64, Node '+process.version,method:'Uncompressed file bytes, gzip with Node defaults. Mathematical sRGB contrast only; no browser, no network simulation, no Shopify CDN.',resources,contrast:[{pair:'ink on paper',ratio:contrast('#252925','#fafbf8')},{pair:'muted on paper',ratio:contrast('#666c63','#fafbf8')},{pair:'white on accent',ratio:contrast('#ffffff','#be3d18')},{pair:'white on monogram olive',ratio:contrast('#ffffff','#606b50')}],notMeasured:['LCP','CLS','INP','Lighthouse','PageSpeed','actual Shopify resource timings','automated or manual WCAG audit']};
+await fs.writeFile('reports/resource-measurements.json',JSON.stringify(report,null,2));console.log(JSON.stringify({resources:resources.slice(0,2),contrast:report.contrast}));

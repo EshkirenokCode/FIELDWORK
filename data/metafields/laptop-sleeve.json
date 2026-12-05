@@ -1,0 +1,19 @@
+{
+  "short_description": "A padded home for your work laptop.",
+  "dimensions": "14-inch: 34 × 25 × 2 cm; 16-inch: 38 × 28 × 2.5 cm",
+  "materials": "420D nylon ripstop shell, polyester lining, matte coil zippers. Padding where needed. Sample specification.",
+  "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+  "fit_items": [
+    {
+      "item": "14-inch size: laptop",
+      "dimensions": "32 × 23 × 2 cm maximum",
+      "note": "Choose the 14-inch sleeve for this device size."
+    },
+    {
+      "item": "16-inch size: laptop",
+      "dimensions": "36 × 25 × 2 cm maximum",
+      "note": "Choose the 16-inch sleeve for this device size."
+    }
+  ],
+  "personalization_enabled": false
+}

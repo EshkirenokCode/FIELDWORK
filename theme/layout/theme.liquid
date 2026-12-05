@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page_title | escape }}{% unless page_title contains shop.name %} — {{ shop.name | escape }}{% endunless %}</title>
+{% if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+<link rel="canonical" href="{{ canonical_url }}">
+{{ content_for_header }}
+{% if product %}<script type="application/ld+json">{{ product | structured_data }}</script>{% endif %}
+{{ 'fieldwork.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'fieldwork.js' | asset_url }}" defer="defer"></script>
+</head>
+<body>
+<a class="skip-link" href="#MainContent">Skip to content</a>
+<div class="demo-notice">FIELDWORK is a fictional portfolio store. No real orders or payments.</div>
+{% sections 'header-group' %}
+<main id="MainContent" tabindex="-1">{{ content_for_layout }}</main>
+{% sections 'footer-group' %}
+{% section 'cart-drawer' %}
+<div id="StoreStatus" class="sr-only" role="status" aria-live="polite"></div>
+<script>window.FW={root:{{ routes.root_url | json }},currency:{{ cart.currency.iso_code | json }}};</script>
+</body></html>

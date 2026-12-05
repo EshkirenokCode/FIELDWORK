@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Makassar",
+  "environment": "User Chrome on macOS; DevTools Responsive mode, no network or CPU throttling. Real Shopify Dev store, theme 197319917940.",
+  "checks": [
+    {
+      "requestedWidth": 360,
+      "actualInnerWidth": 360,
+      "height": 772,
+      "path": "/",
+      "documentScrollWidth": 360,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 360,
+      "actualInnerWidth": 360,
+      "height": 772,
+      "path": "/collections/all",
+      "documentScrollWidth": 360,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 360,
+      "actualInnerWidth": 360,
+      "height": 772,
+      "path": "/products/transit-pack",
+      "documentScrollWidth": 360,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 360,
+      "actualInnerWidth": 360,
+      "height": 772,
+      "path": "/cart",
+      "documentScrollWidth": 360,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 390,
+      "actualInnerWidth": 390,
+      "height": 772,
+      "path": "/",
+      "documentScrollWidth": 390,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 390,
+      "actualInnerWidth": 390,
+      "height": 772,
+      "path": "/collections/all",
+      "documentScrollWidth": 390,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 390,
+      "actualInnerWidth": 390,
+      "height": 772,
+      "path": "/products/transit-pack",
+      "documentScrollWidth": 390,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 390,
+      "actualInnerWidth": 390,
+      "height": 772,
+      "path": "/cart",
+      "documentScrollWidth": 390,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 768,
+      "actualInnerWidth": 768,
+      "height": 772,
+      "path": "/",
+      "documentScrollWidth": 768,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 768,
+      "actualInnerWidth": 768,
+      "height": 772,
+      "path": "/collections/all",
+      "documentScrollWidth": 768,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 768,
+      "actualInnerWidth": 768,
+      "height": 772,
+      "path": "/products/transit-pack",
+      "documentScrollWidth": 768,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 768,
+      "actualInnerWidth": 768,
+      "height": 772,
+      "path": "/cart",
+      "documentScrollWidth": 768,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 1024,
+      "actualInnerWidth": 1024,
+      "height": 772,
+      "path": "/",
+      "documentScrollWidth": 1024,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 1024,
+      "actualInnerWidth": 1024,
+      "height": 772,
+      "path": "/collections/all",
+      "documentScrollWidth": 1024,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 1024,
+      "actualInnerWidth": 1024,
+      "height": 772,
+      "path": "/products/transit-pack",
+      "documentScrollWidth": 1024,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 1024,
+      "actualInnerWidth": 1024,
+      "height": 772,
+      "path": "/cart",
+      "documentScrollWidth": 1024,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 1440,
+      "actualInnerWidth": 1440,
+      "height": 989,
+      "path": "/",
+      "documentScrollWidth": 1440,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 1440,
+      "actualInnerWidth": 1440,
+      "height": 989,
+      "path": "/collections/all",
+      "documentScrollWidth": 1440,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 1440,
+      "actualInnerWidth": 1440,
+      "height": 989,
+      "path": "/products/transit-pack",
+      "documentScrollWidth": 1440,
+      "brokenCompletedImages": 0
+    },
+    {
+      "requestedWidth": 1440,
+      "actualInnerWidth": 1440,
+      "height": 989,
+      "path": "/cart",
+      "documentScrollWidth": 1440,
+      "brokenCompletedImages": 0
+    }
+  ],
+  "boundary": "DOM width and completed-image checks on all 20 routes/sizes. Not a full visual, screen-reader or physical-device audit. Lazy images subsequently scrolled into view for final captures."
+}

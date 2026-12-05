@@ -1,0 +1,24 @@
+{
+  "short_description": "Room for two nights, without the suitcase.",
+  "dimensions": "50 × 30 × 24 cm · 32 L",
+  "materials": "420D nylon ripstop shell, polyester lining, matte coil zippers. Padding where needed. Sample specification.",
+  "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+  "fit_items": [
+    {
+      "item": "Water bottle",
+      "dimensions": "Ø 7 × 25 cm · 750 ml",
+      "note": "Upright in the side pocket."
+    },
+    {
+      "item": "Light layers",
+      "dimensions": "Folded bundle: 28 × 20 × 8 cm",
+      "note": "A T-shirt and light overshirt."
+    },
+    {
+      "item": "Clothing for two nights",
+      "dimensions": "Packing cube: 35 × 25 × 10 cm",
+      "note": "Sample packing arrangement, not a capacity guarantee."
+    }
+  ],
+  "personalization_enabled": false
+}

@@ -1,0 +1,5 @@
+<article class="product-card">
+<a class="card-image" href="{{ product.url }}">{% if product.featured_image %}{{ product.featured_image | image_url: width: 1000 | image_tag: loading: 'lazy', widths: '360, 540, 720, 1000', sizes: '(max-width: 600px) 100vw, 50vw', alt: product.title }}{% else %}{{ 'product-1' | placeholder_svg_tag: 'placeholder' }}{% endif %}<span class="card-type">{{ product.type | escape }}</span></a>
+<div class="card-caption"><div><h3><a href="{{ product.url }}">{{ product.title | escape }}</a></h3><p>{{ product.metafields.custom.short_description.value | escape }}</p></div><span>{{ product.price | money }}</span></div>
+{% unless product.available %}<p class="muted">Sold out</p>{% endunless %}
+</article>

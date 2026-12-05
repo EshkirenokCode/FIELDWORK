@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-05T07:54:30.237Z",
+  "environment": "macOS arm64, Node v26.8.1",
+  "method": "Uncompressed file bytes, gzip with Node defaults. Mathematical sRGB contrast only; no browser, no network simulation, no Shopify CDN.",
+  "resources": [
+    {
+      "file": "fieldwork.css",
+      "bytes": 16745,
+      "gzipBytes": 4304
+    },
+    {
+      "file": "fieldwork.js",
+      "bytes": 9837,
+      "gzipBytes": 3091
+    },
+    {
+      "file": "crossbody-graphite.jpg",
+      "bytes": 213128,
+      "gzipBytes": null
+    },
+    {
+      "file": "crossbody-olive.jpg",
+      "bytes": 235664,
+      "gzipBytes": null
+    },
+    {
+      "file": "daypack-graphite.jpg",
+      "bytes": 166906,
+      "gzipBytes": null
+    },
+    {
+      "file": "daypack-olive.jpg",
+      "bytes": 185296,
+      "gzipBytes": null
+    },
+    {
+      "file": "laptop-sleeve-graphite.jpg",
+      "bytes": 206819,
+      "gzipBytes": null
+    },
+    {
+      "file": "laptop-sleeve-olive.jpg",
+      "bytes": 234487,
+      "gzipBytes": null
+    },
+    {
+      "file": "market-tote-graphite.jpg",
+      "bytes": 169044,
+      "gzipBytes": null
+    },
+    {
+      "file": "market-tote-olive.jpg",
+      "bytes": 184530,
+      "gzipBytes": null
+    },
+    {
+      "file": "tech-organizer-graphite.jpg",
+      "bytes": 285575,
+      "gzipBytes": null
+    },
+    {
+      "file": "tech-organizer-olive.jpg",
+      "bytes": 322378,
+      "gzipBytes": null
+    },
+    {
+      "file": "transit-pack-graphite.jpg",
+      "bytes": 190363,
+      "gzipBytes": null
+    },
+    {
+      "file": "transit-pack-olive.jpg",
+      "bytes": 218887,
+      "gzipBytes": null
+    },
+    {
+      "file": "utility-pouch-graphite.jpg",
+      "bytes": 258699,
+      "gzipBytes": null
+    },
+    {
+      "file": "utility-pouch-olive.jpg",
+      "bytes": 285230,
+      "gzipBytes": null
+    },
+    {
+      "file": "weekender-graphite.jpg",
+      "bytes": 256517,
+      "gzipBytes": null
+    },
+    {
+      "file": "weekender-olive.jpg",
+      "bytes": 294100,
+      "gzipBytes": null
+    }
+  ],
+  "contrast": [
+    {
+      "pair": "ink on paper",
+      "ratio": 14.21
+    },
+    {
+      "pair": "muted on paper",
+      "ratio": 5.2
+    },
+    {
+      "pair": "white on accent",
+      "ratio": 5.43
+    },
+    {
+      "pair": "white on monogram olive",
+      "ratio": 5.65
+    }
+  ],
+  "notMeasured": [
+    "LCP",
+    "CLS",
+    "INP",
+    "Lighthouse",
+    "PageSpeed",
+    "actual Shopify resource timings",
+    "automated or manual WCAG audit"
+  ]
+}

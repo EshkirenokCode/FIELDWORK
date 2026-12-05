@@ -1,0 +1,14 @@
+<section class="cart-page wrap section-space"><p class="eyebrow">FIELDWORK / Your selection</p><h1>Your bag</h1><div data-cart-fragment="main-cart" data-section-id="{{ section.id }}">{% render 'cart-content', cart: cart, routes: routes, cart_form_id: 'PageCartForm', recommendations: section.settings.products %}</div><p class="form-error" role="alert" data-cart-error></p></section>
+{% schema %}
+{
+  "name": "Bag page",
+  "settings": [
+    {
+      "type": "product_list",
+      "id": "products",
+      "label": "Accessory recommendations",
+      "limit": 2
+    }
+  ]
+}
+{% endschema %}

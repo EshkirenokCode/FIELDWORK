@@ -1,0 +1,19 @@
+{
+  "short_description": "Phone, wallet, keys. Leave your pockets free.",
+  "dimensions": "24 × 17 × 8 cm · 3 L",
+  "materials": "420D nylon ripstop shell, polyester lining, matte coil zippers. Padding where needed. Sample specification.",
+  "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+  "fit_items": [
+    {
+      "item": "Phone",
+      "dimensions": "16 × 8 × 1 cm",
+      "note": "Fits in the rear slip pocket."
+    },
+    {
+      "item": "Keys & wallet",
+      "dimensions": "Wallet: 11 × 9 × 2 cm",
+      "note": "Kept separate from your phone."
+    }
+  ],
+  "personalization_enabled": false
+}

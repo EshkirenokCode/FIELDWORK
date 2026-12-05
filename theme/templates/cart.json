@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-cart",
+      "settings": {
+        "products": [
+          "tech-organizer",
+          "utility-pouch"
+        ]
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

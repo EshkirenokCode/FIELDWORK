@@ -1,0 +1,24 @@
+{
+  "short_description": "The lighter option for a day in the city.",
+  "dimensions": "42 × 28 × 14 cm · 16 L",
+  "materials": "420D nylon ripstop shell, polyester lining, foam padding and matte coil zippers. Sample specification.",
+  "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+  "fit_items": [
+    {
+      "item": "Laptop",
+      "dimensions": "32 × 23 × 2 cm",
+      "note": "Maximum device dimensions, including its case."
+    },
+    {
+      "item": "Water bottle",
+      "dimensions": "Ø 7 × 25 cm · 750 ml",
+      "note": "Upright in the side pocket."
+    },
+    {
+      "item": "Light layers",
+      "dimensions": "Folded bundle: 28 × 20 × 8 cm",
+      "note": "A T-shirt and light overshirt."
+    }
+  ],
+  "personalization_enabled": false
+}

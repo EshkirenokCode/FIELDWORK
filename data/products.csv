@@ -1,0 +1,21 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Requires Shipping,Variant Taxable,Status
+transit-pack,Transit Pack,"<p>Keep your laptop apart from the main compartment. Use the front pocket for keys and cables, and the remaining space for lunch and an extra layer.</p>",FIELDWORK,,Backpack,fieldwork-demo,TRUE,Color,Olive,Size,22 L,FW-01-OLI-1,700,shopify,deny,manual,148.0,TRUE,FALSE,active
+transit-pack,,,,,,,,Color,Graphite,Size,22 L,FW-01-GRA-1,700,shopify,deny,manual,148.0,TRUE,FALSE,
+daypack,Daypack,"<p>A smaller backpack for a laptop, a bottle and a light layer. Compare its 16-litre capacity with the Transit Pack if you usually carry a change of clothes.</p>",FIELDWORK,,Backpack,fieldwork-demo,TRUE,Color,Olive,Size,16 L,FW-02-OLI-1,700,shopify,deny,manual,118.0,TRUE,FALSE,active
+daypack,,,,,,,,Color,Graphite,Size,16 L,FW-02-GRA-1,700,shopify,deny,manual,118.0,TRUE,FALSE,
+crossbody,Crossbody,"<p>Three litres for the things you reach for most: phone, wallet and keys. Check the phone dimensions below before choosing this compact shape.</p>",FIELDWORK,,Crossbody,fieldwork-demo,TRUE,Color,Olive,Size,3 L,FW-03-OLI-1,700,shopify,deny,manual,64.0,TRUE,FALSE,active
+crossbody,,,,,,,,Color,Graphite,Size,3 L,FW-03-GRA-1,700,shopify,deny,manual,64.0,TRUE,FALSE,
+weekender,Weekender,"<p>Pack clothes for a couple of nights in the main compartment, with room for a wash kit and a bottle. Use the measurements below to check your packing cubes.</p>",FIELDWORK,,Travel bag,fieldwork-demo,TRUE,Color,Olive,Size,32 L,FW-04-OLI-1,700,shopify,deny,manual,188.0,TRUE,FALSE,active
+weekender,,,,,,,,Color,Graphite,Size,32 L,FW-04-GRA-1,700,shopify,deny,manual,188.0,TRUE,FALSE,
+laptop-sleeve,Laptop Sleeve,"<p>Choose by the dimensions of your laptop, including any case. The 14-inch and 16-inch labels are a guide; the device measurements below are the useful check.</p>",FIELDWORK,,Laptop sleeve,fieldwork-demo,TRUE,Color,Olive,Size,14-inch,FW-05-OLI-1,700,shopify,deny,manual,48.0,TRUE,FALSE,active
+laptop-sleeve,,,,,,,,Color,Olive,Size,16-inch,FW-05-OLI-2,700,shopify,deny,manual,56.0,TRUE,FALSE,
+laptop-sleeve,,,,,,,,Color,Graphite,Size,14-inch,FW-05-GRA-1,700,shopify,deny,manual,48.0,TRUE,FALSE,
+laptop-sleeve,,,,,,,,Color,Graphite,Size,16-inch,FW-05-GRA-2,700,shopify,deny,manual,56.0,TRUE,FALSE,
+tech-organizer,Tech Organizer,<p>Keep a charger and coiled cables in one place so they are easy to move between bags. Check the charger dimensions below for a comfortable fit.</p>,FIELDWORK,,Organizer,fieldwork-demo,TRUE,Color,Olive,Size,Standard,FW-06-OLI-1,700,shopify,deny,manual,38.0,TRUE,FALSE,active
+tech-organizer,,,,,,,,Color,Graphite,Size,Standard,FW-06-GRA-1,700,shopify,deny,manual,38.0,TRUE,FALSE,
+utility-pouch,Utility Pouch,"<p>Choose Small for a wallet and keys, or Large for a charger and cables. Both sizes keep loose essentials together inside a larger bag.</p>",FIELDWORK,,Organizer,fieldwork-demo,TRUE,Color,Olive,Size,Small,FW-07-OLI-1,700,shopify,deny,manual,24.0,TRUE,FALSE,active
+utility-pouch,,,,,,,,Color,Olive,Size,Large,FW-07-OLI-2,700,shopify,deny,manual,32.0,TRUE,FALSE,
+utility-pouch,,,,,,,,Color,Graphite,Size,Small,FW-07-GRA-1,700,shopify,deny,manual,24.0,TRUE,FALSE,
+utility-pouch,,,,,,,,Color,Graphite,Size,Large,FW-07-GRA-2,700,shopify,deny,manual,32.0,TRUE,FALSE,
+market-tote,Market Tote,"<p>An open main compartment for daily errands, a bottle and an extra layer. Carry a laptop in a separate padded sleeve and check the suggested device dimensions below.</p>",FIELDWORK,,Tote,fieldwork-demo,TRUE,Color,Olive,Size,18 L,FW-08-OLI-1,700,shopify,deny,manual,78.0,TRUE,FALSE,active
+market-tote,,,,,,,,Color,Graphite,Size,18 L,FW-08-GRA-1,700,shopify,deny,manual,78.0,TRUE,FALSE,

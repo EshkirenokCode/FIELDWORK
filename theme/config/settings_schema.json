@@ -1,0 +1,21 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "FIELDWORK",
+    "theme_version": "1.0.0",
+    "theme_author": "Ilya Gulevskiy",
+    "theme_documentation_url": "https://shopify.dev/docs/storefronts/themes",
+    "theme_support_url": "https://gulevskii.dev"
+  },
+  {
+    "name": "Brand",
+    "settings": [
+      {
+        "type": "paragraph",
+        
+        
+        "content": "FIELDWORK is a fictional portfolio store. Products and policies are sample content."
+      }
+    ]
+  }
+]

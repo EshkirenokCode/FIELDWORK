@@ -1,0 +1,11 @@
+<header class="site-header wrap">
+<a href="{{ routes.root_url }}" class="wordmark" aria-label="FIELDWORK home">FIELDWORK<span class="brand-square" aria-hidden="true"></span></a>
+<nav aria-label="Main navigation"><a href="{{ routes.all_products_collection_url }}">Shop all</a><a href="{{ routes.root_url }}pages/our-story">Our approach</a><a href="{{ routes.root_url }}pages/care">Care guide</a></nav>
+<a href="{{ routes.cart_url }}" data-open-cart class="cart-link" aria-haspopup="dialog">Bag <span data-cart-count>{{ cart.item_count }}</span></a>
+</header>
+{% schema %}
+{
+  "name": "Header",
+  "settings": []
+}
+{% endschema %}

@@ -1,0 +1,512 @@
+[
+  {
+    "id": 100,
+    "handle": "transit-pack",
+    "title": "Transit Pack",
+    "type": "Backpack",
+    "price": 14800,
+    "available": true,
+    "variants": [
+      {
+        "id": 10000,
+        "title": "Olive / 22 L",
+        "option1": "Olive",
+        "option2": "22 L",
+        "available": true,
+        "price": 14800,
+        "sku": "FW-01-OLI-1",
+        "inventory_quantity": 12,
+        "image": "transit-pack-olive.jpg"
+      },
+      {
+        "id": 10001,
+        "title": "Graphite / 22 L",
+        "option1": "Graphite",
+        "option2": "22 L",
+        "available": true,
+        "price": 14800,
+        "sku": "FW-01-GRA-1",
+        "inventory_quantity": 12,
+        "image": "transit-pack-graphite.jpg"
+      }
+    ],
+    "options": [
+      "Color",
+      "Size"
+    ],
+    "metafields": {
+      "short_description": "A laptop, lunch and a change of clothes.",
+      "dimensions": "46 × 30 × 16 cm · 22 L",
+      "materials": "420D nylon ripstop shell, polyester lining, foam padding and matte coil zippers. Sample specification.",
+      "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+      "fit_items": [
+        {
+          "item": "Laptop",
+          "dimensions": "36 × 25 × 2 cm",
+          "note": "Maximum device dimensions, including its case."
+        },
+        {
+          "item": "Water bottle",
+          "dimensions": "Ø 7 × 25 cm · 750 ml",
+          "note": "Upright in the side pocket."
+        },
+        {
+          "item": "Light layers",
+          "dimensions": "Folded bundle: 28 × 20 × 8 cm",
+          "note": "A T-shirt and light overshirt."
+        }
+      ],
+      "personalization_enabled": true
+    },
+    "description": "<p>Keep your laptop apart from the main compartment. Use the front pocket for keys and cables, and the remaining space for lunch and an extra layer.</p>",
+    "url": "/products/transit-pack"
+  },
+  {
+    "id": 101,
+    "handle": "daypack",
+    "title": "Daypack",
+    "type": "Backpack",
+    "price": 11800,
+    "available": true,
+    "variants": [
+      {
+        "id": 10010,
+        "title": "Olive / 16 L",
+        "option1": "Olive",
+        "option2": "16 L",
+        "available": true,
+        "price": 11800,
+        "sku": "FW-02-OLI-1",
+        "inventory_quantity": 12,
+        "image": "daypack-olive.jpg"
+      },
+      {
+        "id": 10011,
+        "title": "Graphite / 16 L",
+        "option1": "Graphite",
+        "option2": "16 L",
+        "available": false,
+        "price": 11800,
+        "sku": "FW-02-GRA-1",
+        "inventory_quantity": 0,
+        "image": "daypack-graphite.jpg"
+      }
+    ],
+    "options": [
+      "Color",
+      "Size"
+    ],
+    "metafields": {
+      "short_description": "The lighter option for a day in the city.",
+      "dimensions": "42 × 28 × 14 cm · 16 L",
+      "materials": "420D nylon ripstop shell, polyester lining, foam padding and matte coil zippers. Sample specification.",
+      "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+      "fit_items": [
+        {
+          "item": "Laptop",
+          "dimensions": "32 × 23 × 2 cm",
+          "note": "Maximum device dimensions, including its case."
+        },
+        {
+          "item": "Water bottle",
+          "dimensions": "Ø 7 × 25 cm · 750 ml",
+          "note": "Upright in the side pocket."
+        },
+        {
+          "item": "Light layers",
+          "dimensions": "Folded bundle: 28 × 20 × 8 cm",
+          "note": "A T-shirt and light overshirt."
+        }
+      ],
+      "personalization_enabled": false
+    },
+    "description": "<p>A smaller backpack for a laptop, a bottle and a light layer. Compare its 16-litre capacity with the Transit Pack if you usually carry a change of clothes.</p>",
+    "url": "/products/daypack"
+  },
+  {
+    "id": 102,
+    "handle": "crossbody",
+    "title": "Crossbody",
+    "type": "Crossbody",
+    "price": 6400,
+    "available": true,
+    "variants": [
+      {
+        "id": 10020,
+        "title": "Olive / 3 L",
+        "option1": "Olive",
+        "option2": "3 L",
+        "available": true,
+        "price": 6400,
+        "sku": "FW-03-OLI-1",
+        "inventory_quantity": 12,
+        "image": "crossbody-olive.jpg"
+      },
+      {
+        "id": 10021,
+        "title": "Graphite / 3 L",
+        "option1": "Graphite",
+        "option2": "3 L",
+        "available": true,
+        "price": 6400,
+        "sku": "FW-03-GRA-1",
+        "inventory_quantity": 12,
+        "image": "crossbody-graphite.jpg"
+      }
+    ],
+    "options": [
+      "Color",
+      "Size"
+    ],
+    "metafields": {
+      "short_description": "Phone, wallet, keys. Leave your pockets free.",
+      "dimensions": "24 × 17 × 8 cm · 3 L",
+      "materials": "420D nylon ripstop shell, polyester lining, matte coil zippers. Padding where needed. Sample specification.",
+      "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+      "fit_items": [
+        {
+          "item": "Phone",
+          "dimensions": "16 × 8 × 1 cm",
+          "note": "Fits in the rear slip pocket."
+        },
+        {
+          "item": "Keys & wallet",
+          "dimensions": "Wallet: 11 × 9 × 2 cm",
+          "note": "Kept separate from your phone."
+        }
+      ],
+      "personalization_enabled": false
+    },
+    "description": "<p>Three litres for the things you reach for most: phone, wallet and keys. Check the phone dimensions below before choosing this compact shape.</p>",
+    "url": "/products/crossbody"
+  },
+  {
+    "id": 103,
+    "handle": "weekender",
+    "title": "Weekender",
+    "type": "Travel bag",
+    "price": 18800,
+    "available": true,
+    "variants": [
+      {
+        "id": 10030,
+        "title": "Olive / 32 L",
+        "option1": "Olive",
+        "option2": "32 L",
+        "available": true,
+        "price": 18800,
+        "sku": "FW-04-OLI-1",
+        "inventory_quantity": 12,
+        "image": "weekender-olive.jpg"
+      },
+      {
+        "id": 10031,
+        "title": "Graphite / 32 L",
+        "option1": "Graphite",
+        "option2": "32 L",
+        "available": true,
+        "price": 18800,
+        "sku": "FW-04-GRA-1",
+        "inventory_quantity": 12,
+        "image": "weekender-graphite.jpg"
+      }
+    ],
+    "options": [
+      "Color",
+      "Size"
+    ],
+    "metafields": {
+      "short_description": "Room for two nights, without the suitcase.",
+      "dimensions": "50 × 30 × 24 cm · 32 L",
+      "materials": "420D nylon ripstop shell, polyester lining, matte coil zippers. Padding where needed. Sample specification.",
+      "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+      "fit_items": [
+        {
+          "item": "Water bottle",
+          "dimensions": "Ø 7 × 25 cm · 750 ml",
+          "note": "Upright in the side pocket."
+        },
+        {
+          "item": "Light layers",
+          "dimensions": "Folded bundle: 28 × 20 × 8 cm",
+          "note": "A T-shirt and light overshirt."
+        },
+        {
+          "item": "Clothing for two nights",
+          "dimensions": "Packing cube: 35 × 25 × 10 cm",
+          "note": "Sample packing arrangement, not a capacity guarantee."
+        }
+      ],
+      "personalization_enabled": false
+    },
+    "description": "<p>Pack clothes for a couple of nights in the main compartment, with room for a wash kit and a bottle. Use the measurements below to check your packing cubes.</p>",
+    "url": "/products/weekender"
+  },
+  {
+    "id": 104,
+    "handle": "laptop-sleeve",
+    "title": "Laptop Sleeve",
+    "type": "Laptop sleeve",
+    "price": 4800,
+    "available": true,
+    "variants": [
+      {
+        "id": 10040,
+        "title": "Olive / 14-inch",
+        "option1": "Olive",
+        "option2": "14-inch",
+        "available": true,
+        "price": 4800,
+        "sku": "FW-05-OLI-1",
+        "inventory_quantity": 12,
+        "image": "laptop-sleeve-olive.jpg"
+      },
+      {
+        "id": 10041,
+        "title": "Olive / 16-inch",
+        "option1": "Olive",
+        "option2": "16-inch",
+        "available": true,
+        "price": 5600,
+        "sku": "FW-05-OLI-2",
+        "inventory_quantity": 12,
+        "image": "laptop-sleeve-olive.jpg"
+      },
+      {
+        "id": 10042,
+        "title": "Graphite / 14-inch",
+        "option1": "Graphite",
+        "option2": "14-inch",
+        "available": true,
+        "price": 4800,
+        "sku": "FW-05-GRA-1",
+        "inventory_quantity": 12,
+        "image": "laptop-sleeve-graphite.jpg"
+      },
+      {
+        "id": 10043,
+        "title": "Graphite / 16-inch",
+        "option1": "Graphite",
+        "option2": "16-inch",
+        "available": false,
+        "price": 5600,
+        "sku": "FW-05-GRA-2",
+        "inventory_quantity": 0,
+        "image": "laptop-sleeve-graphite.jpg"
+      }
+    ],
+    "options": [
+      "Color",
+      "Size"
+    ],
+    "metafields": {
+      "short_description": "A padded home for your work laptop.",
+      "dimensions": "14-inch: 34 × 25 × 2 cm; 16-inch: 38 × 28 × 2.5 cm",
+      "materials": "420D nylon ripstop shell, polyester lining, matte coil zippers. Padding where needed. Sample specification.",
+      "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+      "fit_items": [
+        {
+          "item": "14-inch size: laptop",
+          "dimensions": "32 × 23 × 2 cm maximum",
+          "note": "Choose the 14-inch sleeve for this device size."
+        },
+        {
+          "item": "16-inch size: laptop",
+          "dimensions": "36 × 25 × 2 cm maximum",
+          "note": "Choose the 16-inch sleeve for this device size."
+        }
+      ],
+      "personalization_enabled": false
+    },
+    "description": "<p>Choose by the dimensions of your laptop, including any case. The 14-inch and 16-inch labels are a guide; the device measurements below are the useful check.</p>",
+    "url": "/products/laptop-sleeve"
+  },
+  {
+    "id": 105,
+    "handle": "tech-organizer",
+    "title": "Tech Organizer",
+    "type": "Organizer",
+    "price": 3800,
+    "available": true,
+    "variants": [
+      {
+        "id": 10050,
+        "title": "Olive / Standard",
+        "option1": "Olive",
+        "option2": "Standard",
+        "available": true,
+        "price": 3800,
+        "sku": "FW-06-OLI-1",
+        "inventory_quantity": 12,
+        "image": "tech-organizer-olive.jpg"
+      },
+      {
+        "id": 10051,
+        "title": "Graphite / Standard",
+        "option1": "Graphite",
+        "option2": "Standard",
+        "available": true,
+        "price": 3800,
+        "sku": "FW-06-GRA-1",
+        "inventory_quantity": 12,
+        "image": "tech-organizer-graphite.jpg"
+      }
+    ],
+    "options": [
+      "Color",
+      "Size"
+    ],
+    "metafields": {
+      "short_description": "Charger, cables, adapter. All in one place.",
+      "dimensions": "22 × 15 × 6 cm",
+      "materials": "420D nylon ripstop shell, polyester lining, matte coil zippers. Padding where needed. Sample specification.",
+      "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+      "fit_items": [
+        {
+          "item": "Cables & charger",
+          "dimensions": "Charger: 8 × 8 × 3 cm",
+          "note": "One compact charger and two coiled cables."
+        }
+      ],
+      "personalization_enabled": false
+    },
+    "description": "<p>Keep a charger and coiled cables in one place so they are easy to move between bags. Check the charger dimensions below for a comfortable fit.</p>",
+    "url": "/products/tech-organizer"
+  },
+  {
+    "id": 106,
+    "handle": "utility-pouch",
+    "title": "Utility Pouch",
+    "type": "Organizer",
+    "price": 2400,
+    "available": true,
+    "variants": [
+      {
+        "id": 10060,
+        "title": "Olive / Small",
+        "option1": "Olive",
+        "option2": "Small",
+        "available": true,
+        "price": 2400,
+        "sku": "FW-07-OLI-1",
+        "inventory_quantity": 12,
+        "image": "utility-pouch-olive.jpg"
+      },
+      {
+        "id": 10061,
+        "title": "Olive / Large",
+        "option1": "Olive",
+        "option2": "Large",
+        "available": true,
+        "price": 3200,
+        "sku": "FW-07-OLI-2",
+        "inventory_quantity": 12,
+        "image": "utility-pouch-olive.jpg"
+      },
+      {
+        "id": 10062,
+        "title": "Graphite / Small",
+        "option1": "Graphite",
+        "option2": "Small",
+        "available": true,
+        "price": 2400,
+        "sku": "FW-07-GRA-1",
+        "inventory_quantity": 12,
+        "image": "utility-pouch-graphite.jpg"
+      },
+      {
+        "id": 10063,
+        "title": "Graphite / Large",
+        "option1": "Graphite",
+        "option2": "Large",
+        "available": true,
+        "price": 3200,
+        "sku": "FW-07-GRA-2",
+        "inventory_quantity": 12,
+        "image": "utility-pouch-graphite.jpg"
+      }
+    ],
+    "options": [
+      "Color",
+      "Size"
+    ],
+    "metafields": {
+      "short_description": "The small things that disappear in bigger bags.",
+      "dimensions": "Small: 18 × 12 × 4 cm; Large: 22 × 15 × 5 cm",
+      "materials": "420D nylon ripstop shell, polyester lining, matte coil zippers. Padding where needed. Sample specification.",
+      "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+      "fit_items": [
+        {
+          "item": "Cables & charger",
+          "dimensions": "Charger: 8 × 8 × 3 cm",
+          "note": "One compact charger and two coiled cables."
+        }
+      ],
+      "personalization_enabled": false
+    },
+    "description": "<p>Choose Small for a wallet and keys, or Large for a charger and cables. Both sizes keep loose essentials together inside a larger bag.</p>",
+    "url": "/products/utility-pouch"
+  },
+  {
+    "id": 107,
+    "handle": "market-tote",
+    "title": "Market Tote",
+    "type": "Tote",
+    "price": 7800,
+    "available": true,
+    "variants": [
+      {
+        "id": 10070,
+        "title": "Olive / 18 L",
+        "option1": "Olive",
+        "option2": "18 L",
+        "available": true,
+        "price": 7800,
+        "sku": "FW-08-OLI-1",
+        "inventory_quantity": 12,
+        "image": "market-tote-olive.jpg"
+      },
+      {
+        "id": 10071,
+        "title": "Graphite / 18 L",
+        "option1": "Graphite",
+        "option2": "18 L",
+        "available": true,
+        "price": 7800,
+        "sku": "FW-08-GRA-1",
+        "inventory_quantity": 12,
+        "image": "market-tote-graphite.jpg"
+      }
+    ],
+    "options": [
+      "Color",
+      "Size"
+    ],
+    "metafields": {
+      "short_description": "For the commute, the market and the way home.",
+      "dimensions": "38 × 34 × 14 cm · 18 L",
+      "materials": "420D nylon ripstop shell, polyester lining, matte coil zippers. Padding where needed. Sample specification.",
+      "care": "Spot clean with a damp cloth and mild soap. Air dry open. Do not machine wash, bleach or tumble dry.",
+      "fit_items": [
+        {
+          "item": "Laptop",
+          "dimensions": "32 × 23 × 2 cm",
+          "note": "Maximum device dimensions, including its case."
+        },
+        {
+          "item": "Water bottle",
+          "dimensions": "Ø 7 × 25 cm · 750 ml",
+          "note": "Upright in the side pocket."
+        },
+        {
+          "item": "Light layers",
+          "dimensions": "Folded bundle: 28 × 20 × 8 cm",
+          "note": "A T-shirt and light overshirt."
+        }
+      ],
+      "personalization_enabled": false
+    },
+    "description": "<p>An open main compartment for daily errands, a bottle and an extra layer. Carry a laptop in a separate padded sleeve and check the suggested device dimensions below.</p>",
+    "url": "/products/market-tote"
+  }
+]

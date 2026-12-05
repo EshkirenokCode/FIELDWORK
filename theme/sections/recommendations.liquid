@@ -1,0 +1,25 @@
+<section class="recommendations wrap section-space"><div class="section-heading"><div><p class="eyebrow">Keep small things together</p><h2>{{ section.settings.heading | escape }}</h2></div></div><div class="recommendation-grid">{% for p in section.settings.products %}{% if p.id != product.id %}{% render 'product-card', product: p %}{% endif %}{% endfor %}</div></section>
+{% schema %}
+{
+  "name": "Selected accessories",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "A little more order."
+    },
+    {
+      "type": "product_list",
+      "id": "products",
+      "label": "Recommended products",
+      "limit": 3
+    }
+  ],
+  "presets": [
+    {
+      "name": "Selected accessories"
+    }
+  ]
+}
+{% endschema %}

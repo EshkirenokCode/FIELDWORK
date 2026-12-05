@@ -1,0 +1,45 @@
+{
+  "method": "Generated master per product; reference-image edit for Graphite. No independent alternate-angle generations. Same masters reused throughout storefront. JPEG quality 80, 1536×1024. Physical products do not exist.",
+  "products": [
+    {
+      "handle": "transit-pack",
+      "olive": "transit-pack-olive.jpg",
+      "graphite": "transit-pack-graphite.jpg"
+    },
+    {
+      "handle": "daypack",
+      "olive": "daypack-olive.jpg",
+      "graphite": "daypack-graphite.jpg"
+    },
+    {
+      "handle": "crossbody",
+      "olive": "crossbody-olive.jpg",
+      "graphite": "crossbody-graphite.jpg"
+    },
+    {
+      "handle": "weekender",
+      "olive": "weekender-olive.jpg",
+      "graphite": "weekender-graphite.jpg"
+    },
+    {
+      "handle": "laptop-sleeve",
+      "olive": "laptop-sleeve-olive.jpg",
+      "graphite": "laptop-sleeve-graphite.jpg"
+    },
+    {
+      "handle": "tech-organizer",
+      "olive": "tech-organizer-olive.jpg",
+      "graphite": "tech-organizer-graphite.jpg"
+    },
+    {
+      "handle": "utility-pouch",
+      "olive": "utility-pouch-olive.jpg",
+      "graphite": "utility-pouch-graphite.jpg"
+    },
+    {
+      "handle": "market-tote",
+      "olive": "market-tote-olive.jpg",
+      "graphite": "market-tote-graphite.jpg"
+    }
+  ]
+}

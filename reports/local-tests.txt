@@ -1,0 +1,22 @@
+✔ shipped add handler uppercases initials, opens dialog and blocks repeated submission (11.126833ms)
+✔ shipped handler displays a 422 stock message and unlocks add (0.493291ms)
+✔ shipped handler reports network ambiguity and does not retry the mutation (0.415416ms)
+✔ shipped variant handler disables both CTAs and rejects invalid initials (0.320334ms)
+✔ all templates render from actual Liquid, not duplicated page markup (31.389167ms)
+✔ catalogue has eight real fixture products and selectable sold-out variants (0.145625ms)
+✔ empty cart and empty filtered collection have recovery paths (3.740125ms)
+✔ filters and sorting narrow results without losing matching products (2.5735ms)
+✔ product serializes availability and exposes editable fit data and initial property (2.16475ms)
+✔ selected sold-out variant renders disabled purchase buttons (2.845125ms)
+✔ two personalizations use different line keys, totals are integer cents (3.281875ms)
+✔ sold-out / excessive quantities / invalid initials are rejected by fixture (0.353417ms)
+✔ bundled section refresh contains independent forms and cart properties (1.470708ms)
+✔ cart escapes user controlled line properties (2.030334ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 107.743291

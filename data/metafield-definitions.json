@@ -1,0 +1,44 @@
+[
+  {
+    "namespace": "custom",
+    "key": "short_description",
+    "name": "Short description",
+    "type": "single_line_text_field",
+    "ownerType": "PRODUCT"
+  },
+  {
+    "namespace": "custom",
+    "key": "dimensions",
+    "name": "Dimensions",
+    "type": "multi_line_text_field",
+    "ownerType": "PRODUCT"
+  },
+  {
+    "namespace": "custom",
+    "key": "materials",
+    "name": "Materials",
+    "type": "multi_line_text_field",
+    "ownerType": "PRODUCT"
+  },
+  {
+    "namespace": "custom",
+    "key": "care",
+    "name": "Care",
+    "type": "multi_line_text_field",
+    "ownerType": "PRODUCT"
+  },
+  {
+    "namespace": "custom",
+    "key": "fit_items",
+    "name": "What fits inside",
+    "type": "json",
+    "ownerType": "PRODUCT"
+  },
+  {
+    "namespace": "custom",
+    "key": "personalization_enabled",
+    "name": "Enable initials",
+    "type": "boolean",
+    "ownerType": "PRODUCT"
+  }
+]
